@@ -1,0 +1,7 @@
+node_modules/
+.env*
+.expo/
+ios/
+android/
+supabase/.branches/
+supabase/.temp/
